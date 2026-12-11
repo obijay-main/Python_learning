@@ -25,4 +25,3 @@ else:
     else:
         price += 1800
         print(f"Price: {price}")
-
